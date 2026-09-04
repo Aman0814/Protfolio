@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra Gadgets Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="logo">
+            <img src="images/mintra.png" alt="">
+        </div>
+
+        <nav>
+            <a href="#">MEN</a>
+            <a href="#">WOMEN</a>
+            <a href="#">KIDS</a>
+            <a href="#">HOME</a>
+            <a href="#">BEAUTY</a>
+            <a href="#">GENZ</a>
+            <a href="#">STUDIO</a>
+        </nav>
+
+        <div class="search">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Search for products, brands and more">
+        </div>
+
+        <div class="icons">
+            <div>
+                <i class="fa-regular fa-user"></i>
+                <p>Profile</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-heart"></i>
+                <p>Wishlist</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-bag-shopping"></i>
+                <p>Bag</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <section class="container">
+
+        <!-- LEFT FILTER -->
+        <aside class="sidebar">
+            <h2>FILTERS</h2>
+            <hr>
+            <h3>GENDER</h3>
+            <label><input type="checkbox"> Men</label>
+            <label><input type="checkbox"> Women</label>
+            <label><input type="checkbox"> Boys</label>
+            <label><input type="checkbox"> Girls</label>
+            <hr>
+            <h3>CATEGORIES</h3>
+            <label><input type="checkbox"> Headphones</label>
+            <label><input type="checkbox"> Speakers</label>
+            <label><input type="checkbox"> Smart Watches</label>
+            <label><input type="checkbox"> Fitness Bands</label>
+            <hr>
+            <h3>BRANDS</h3>
+            <label><input type="checkbox"> boAt</label>
+            <label><input type="checkbox"> Noise</label>
+            <label><input type="checkbox"> Fire-Boltt</label>
+            <label><input type="checkbox"> JBL</label>
+            <label><input type="checkbox"> Mivi</label>
+            <label><input type="checkbox"> Boult</label>
+            <hr>
+            <h3>PRICE</h3>
+            <label><input type="checkbox"> Under ₹499</label>
+            <label><input type="checkbox"> ₹500-999</label>
+            <label><input type="checkbox"> ₹1000-1999</label>
+            <label><input type="checkbox"> Above ₹2000</label>
+        </aside>
+
+        <!-- PRODUCT AREA -->
+        <div class="main-content">
+            <div class="topbar">
+                <div class="breadcrumb">
+                    Home / Accessories / <b>Gadgets</b>
+                </div>
+                <div class="sort">
+                    <select>
+                        <option>Sort by : Recommended</option>
+                        <option>What's New</option>
+                        <option>Popularity</option>
+                        <option>Better Discount</option>
+                        <option>Price : Low to High</option>
+                        <option>Price : High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products">
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?1" alt="boAt Airdopes 141">
+                    <h3>boAt Airdopes 141</h3>
+                    <p class="rating">⭐ 4.5 | 23k</p>
+                    <div class="price">
+                        <span class="new">₹899</span>
+                        <span class="old">₹2,999</span>
+                        <span class="off">70% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?2" alt="Noise ColorFit Pulse">
+                    <h3>Noise ColorFit Pulse</h3>
+                    <p class="rating">⭐ 4.3 | 10k</p>
+                    <div class="price">
+                        <span class="new">₹1,699</span>
+                        <span class="old">₹4,999</span>
+                        <span class="off">66% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?3" alt="JBL Go Speaker">
+                    <h3>JBL Go Speaker</h3>
+                    <p class="rating">⭐ 4.4 | 8k</p>
+                    <div class="price">
+                        <span class="new">₹1,299</span>
+                        <span class="old">₹3,499</span>
+                        <span class="off">63% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?4" alt="Fire-Boltt Ninja">
+                    <h3>Fire-Boltt Ninja</h3>
+                    <p class="rating">⭐ 4.2 | 11k</p>
+                    <div class="price">
+                        <span class="new">₹2,099</span>
+                        <span class="old">₹5,999</span>
+                        <span class="off">65% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?5" alt="Mivi DuoPods">
+                    <h3>Mivi DuoPods</h3>
+                    <p class="rating">⭐ 4.5 | 17k</p>
+                    <div class="price">
+                        <span class="new">₹999</span>
+                        <span class="old">₹2,499</span>
+                        <span class="off">60% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?6" alt="Boult Audio X1">
+                    <h3>Boult Audio X1</h3>
+                    <p class="rating">⭐ 4.4 | 6k</p>
+                    <div class="price">
+                        <span class="new">₹1,099</span>
+                        <span class="old">₹2,999</span>
+                        <span class="off">63% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?7" alt="Realme Buds Air">
+                    <h3>Realme Buds Air</h3>
+                    <p class="rating">⭐ 4.6 | 13k</p>
+                    <div class="price">
+                        <span class="new">₹1,799</span>
+                        <span class="old">₹4,499</span>
+                        <span class="off">60% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?8" alt="Samsung Galaxy Fit">
+                    <h3>Samsung Galaxy Fit</h3>
+                    <p class="rating">⭐ 4.3 | 5k</p>
+                    <div class="price">
+                        <span class="new">₹2,499</span>
+                        <span class="old">₹5,999</span>
+                        <span class="off">58% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?9" alt="boAt Stone 350">
+                    <h3>boAt Stone 350</h3>
+                    <p class="rating">⭐ 4.7 | 18k</p>
+                    <div class="price">
+                        <span class="new">₹1,299</span>
+                        <span class="old">₹3,499</span>
+                        <span class="off">63% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?10" alt="Noise Earbuds">
+                    <h3>Noise Earbuds</h3>
+                    <p class="rating">⭐ 4.5 | 12k</p>
+                    <div class="price">
+                        <span class="new">₹1,199</span>
+                        <span class="old">₹3,299</span>
+                        <span class="off">64% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?11" alt="JBL Tune 510BT">
+                    <h3>JBL Tune 510BT</h3>
+                    <p class="rating">⭐ 4.6 | 9k</p>
+                    <div class="price">
+                        <span class="new">₹2,499</span>
+                        <span class="old">₹4,999</span>
+                        <span class="off">50% OFF</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/300/360?12" alt="Fire-Boltt Visionary">
+                    <h3>Fire-Boltt Visionary</h3>
+                    <p class="rating">⭐ 4.4 | 7k</p>
+                    <div class="price">
+                        <span class="new">₹2,799</span>
+                        <span class="old">₹6,999</span>
+                        <span class="off">60% OFF</span>
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+                <div class="footer-content">
+                    <div>
+                        <h3>ONLINE SHOPPING</h3>
+                        <p>Men</p>
+                        <p>Women</p>
+                        <p>Kids</p>
+                        <p>Home & Living</p>
+                        <p>Beauty</p>
+                    </div>
+                    <div>
+                        <h3>CUSTOMER POLICIES</h3>
+                        <p>Contact Us</p>
+                        <p>FAQ</p>
+                        <p>Terms Of Use</p>
+                        <p>Privacy Policy</p>
+                    </div>
+                    <div>
+                        <h3>EXPERIENCE MYNTRA APP</h3>
+                        <p>Google Play</p>
+                        <p>App Store</p>
+                    </div>
+                </div>
+                <p class="copyright">© 2026 Myntra Clone | HTML & CSS Project</p>
+            </footer>
+        </div>
+    </section>
+
+</body>
+
+</html>
